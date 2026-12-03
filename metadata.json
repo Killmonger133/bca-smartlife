@@ -1,0 +1,6 @@
+{
+  "name": "BCA SmartLife",
+  "description": "Independent student fintech prototype integrating lifestyle discovery, AI cashflow coaching, and gamified savings goals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
